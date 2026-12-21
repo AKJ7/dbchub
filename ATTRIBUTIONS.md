@@ -21,7 +21,7 @@ The sections below are generated from `databases/SOURCES.json` by
 - **Source:** https://github.com/commaai/opendbc
 - **License:** MIT — full text in [`THIRD_PARTY_LICENSES/opendbc-LICENSE.txt`](THIRD_PARTY_LICENSES/opendbc-LICENSE.txt)
 - **Credit:** © comma.ai, Inc. — opendbc (MIT)
-- **Imported at commit:** `27fa1c5d8eed3238a0a78c52ff5abb6cdc807bd2`
+- **Imported at commit:** `8ce7a970bc461da138aa5e54239afcfd02d5b4ca`
 
 | Path | Upstream |
 |---|---|
@@ -347,7 +347,7 @@ The sections below are generated from `databases/SOURCES.json` by
 - **Source:** https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills
 - **License:** MIT — full text in [`THIRD_PARTY_LICENSES/CSS-Electronics-can-bus-reverse-engineering-skills-LICENSE.txt`](THIRD_PARTY_LICENSES/CSS-Electronics-can-bus-reverse-engineering-skills-LICENSE.txt)
 - **Credit:** © 2026 CSS Electronics — can-bus-reverse-engineering-skills (MIT)
-- **Imported at commit:** `619475ae696ec93f3c635639144eb8af19bb261a`
+- **Imported at commit:** `4d6ab27c4b23cdbaee6eeeb9ec3b36d5a25e74b5`
 
 | Path | Upstream |
 |---|---|
@@ -462,7 +462,7 @@ The sections below are generated from `databases/SOURCES.json` by
 - **Source:** https://github.com/cadillacwilliams/opendbc-byd-shark
 - **License:** MIT — full text in [`THIRD_PARTY_LICENSES/opendbc-LICENSE.txt`](THIRD_PARTY_LICENSES/opendbc-LICENSE.txt)
 - **Credit:** © comma.ai, Inc. and cadillacwilliams contributors — opendbc fork (MIT)
-- **Imported at commit:** `7192b144d3aee7ebab6bebb64facc54ac8f892de`
+- **Imported at commit:** `13f71d412f2e6761bc328b6c293001c03244aa40`
 
 | Path | Upstream |
 |---|---|

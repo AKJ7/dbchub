@@ -5,7 +5,7 @@
     {
       "name": "comma.ai opendbc",
       "url": "https://github.com/commaai/opendbc",
-      "commit": "27fa1c5d8eed3238a0a78c52ff5abb6cdc807bd2",
+      "commit": "8ce7a970bc461da138aa5e54239afcfd02d5b4ca",
       "license": "MIT",
       "license_file": "THIRD_PARTY_LICENSES/opendbc-LICENSE.txt",
       "license_upstream": "LICENSE",
@@ -756,7 +756,7 @@
     {
       "name": "CSS-Electronics/can-bus-reverse-engineering-skills",
       "url": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills",
-      "commit": "619475ae696ec93f3c635639144eb8af19bb261a",
+      "commit": "4d6ab27c4b23cdbaee6eeeb9ec3b36d5a25e74b5",
       "license": "MIT",
       "license_file": "THIRD_PARTY_LICENSES/CSS-Electronics-can-bus-reverse-engineering-skills-LICENSE.txt",
       "license_upstream": "LICENSE",
@@ -926,7 +926,7 @@
     {
       "name": "cadillacwilliams/opendbc-byd-shark (fork of comma.ai opendbc)",
       "url": "https://github.com/cadillacwilliams/opendbc-byd-shark",
-      "commit": "7192b144d3aee7ebab6bebb64facc54ac8f892de",
+      "commit": "13f71d412f2e6761bc328b6c293001c03244aa40",
       "license": "MIT",
       "license_file": "THIRD_PARTY_LICENSES/opendbc-LICENSE.txt",
       "license_upstream": "LICENSE",
